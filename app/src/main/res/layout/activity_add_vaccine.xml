@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- activity_add_vaccine.xml — FIXED: Toolbar added at top -->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white">
+
+    <!-- Toolbar with back arrow -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/brand_green"
+        app:titleTextColor="@color/white"
+        app:navigationIcon="@drawable/ic_arrow_back"
+        app:navigationIconTint="@color/white"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <!-- Vaccine Name -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilVaccineName"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:hint="Vaccine Name (e.g. Rabies) *"
+                app:boxStrokeColor="@color/brand_green">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etVaccineName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="text"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Date Given -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilDateGiven"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:hint="Date Given (DD/MM/YYYY) *"
+                app:boxStrokeColor="@color/brand_green">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etDateGiven"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="text"
+                    android:focusable="false"
+                    android:clickable="true"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Next Due Date -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilNextDue"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:hint="Next Due Date (DD/MM/YYYY)"
+                app:boxStrokeColor="@color/brand_green">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etNextDue"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="text"
+                    android:focusable="false"
+                    android:clickable="true"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Clinic / Vet Name -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilClinic"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="28dp"
+                android:hint="Clinic / Vet Name (optional)"
+                app:boxStrokeColor="@color/brand_green">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etClinic"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="text"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Save / Update button -->
+            <Button
+                android:id="@+id/btnSaveVaccine"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="Save Record"
+                android:textSize="16sp"
+                android:backgroundTint="@color/brand_green"
+                android:layout_marginBottom="30dp"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

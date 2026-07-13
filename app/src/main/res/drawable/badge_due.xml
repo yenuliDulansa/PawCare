@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Rounded rectangle background for the DUE date badge on reminder cards -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <corners android:radius="8dp"/>
+    <!-- Color is set programmatically in ReminderAdapter (green or red) -->
+    <solid android:color="#1D9E75"/>
+</shape>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "827901287175",
+    "project_id": "pawcare-9942c",
+    "storage_bucket": "pawcare-9942c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:827901287175:android:5d05bcf74caf2cb8dcc3a2",
+        "android_client_info": {
+          "package_name": "com.example.pawcare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmNV34lrOnUxbvv8hNL4BgjDPNKPIcE1E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- colors.xml -->
+<resources>
+    <!-- PawCare brand green -->
+    <color name="brand_green">#1D9E75</color>
+    <color name="brand_green_dark">#145F47</color>
+    <color name="brand_green_light">#E1F5EE</color>
+
+    <!-- UI colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#1A1A2E</color>
+    <color name="gray">#666666</color>
+    <color name="light_gray">#F5F5F5</color>
+    <color name="red_error">#D32F2F</color>
+
+    <!-- Bubble colors for AI chat (Practical 05 pattern — two activities) -->
+    <color name="bubble_user">#1D9E75</color>
+    <color name="bubble_ai">#F0FAF6</color>
+    <color name="bubble_user_text">#FFFFFF</color>
+    <color name="bubble_ai_text">#1A1A2E</color>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/menu/bottom_nav_menu.xml -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="My Pets"/>
+
+    <item
+        android:id="@+id/nav_ai"
+        android:icon="@android:drawable/ic_dialog_info"
+        android:title="AI Chat"/>
+
+    <item
+        android:id="@+id/nav_reminders"
+        android:icon="@android:drawable/ic_popup_reminder"
+        android:title="Reminders"/>
+
+</menu>

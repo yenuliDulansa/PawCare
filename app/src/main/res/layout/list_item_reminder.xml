@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- list_item_reminder.xml — one card per vaccination reminder -->
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="3dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="14dp"
+        android:gravity="center_vertical">
+
+        <!-- Left: colored urgency indicator bar -->
+        <View
+            android:id="@+id/viewUrgency"
+            android:layout_width="5dp"
+            android:layout_height="60dp"
+            android:background="@color/brand_green"
+            android:layout_marginEnd="14dp"/>
+
+        <!-- Center: text info -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <!-- Pet name -->
+            <TextView
+                android:id="@+id/tvReminderPetName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Buddy"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textColor="@color/black"/>
+
+            <!-- Vaccine name -->
+            <TextView
+                android:id="@+id/tvReminderVaccineName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="💉 Rabies"
+                android:textSize="13sp"
+                android:textColor="@color/gray"
+                android:layout_marginTop="3dp"/>
+
+            <!-- Clinic -->
+            <TextView
+                android:id="@+id/tvReminderClinic"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📍 City Vet Clinic"
+                android:textSize="12sp"
+                android:textColor="@color/gray"
+                android:layout_marginTop="2dp"
+                android:visibility="gone"/>
+
+        </LinearLayout>
+
+        <!-- Right: due date badge -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/badge_due"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="DUE"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:textColor="@color/white"/>
+
+            <TextView
+                android:id="@+id/tvReminderDueDate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="12/08/26"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:textColor="@color/white"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>
