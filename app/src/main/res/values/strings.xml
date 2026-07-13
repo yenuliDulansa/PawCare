@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PawCare</string>
+
+    <string name="groq_api_key">pasteyour groq api key</string>
+
+
+
+
+    
+    <string-array name="species_array">
+        <item>Dog</item>
+        <item>Cat</item>
+        <item>Bird</item>
+        <item>Rabbit</item>
+        <item>Fish</item>
+        <item>Hamster</item>
+        <item>Other</item>
+    </string-array>
+
+    <!-- Gender options -->
+    <string-array name="gender_array">
+        <item>Male</item>
+        <item>Female</item>
+    </string-array>
+
+    <!-- Nav labels -->
+    <string name="nav_home">My Pets</string>
+    <string name="nav_ai">AI Chat</string>
+    <string name="nav_reminders">Reminders</string>
+
+    <!-- Buttons -->
+    <string name="btn_login">Login</string>
+    <string name="btn_register">Register</string>
+    <string name="btn_add_pet">Add Pet</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_send">Send</string>
+    <string name="btn_add_vaccine">Add Vaccination</string>
+
+    <!-- Hints -->
+    <string name="hint_email">Email Address</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_pet_name">Pet Name</string>
+    <string name="hint_breed">Breed (optional)</string>
+    <string name="hint_dob">Date of Birth (DD/MM/YYYY)</string>
+    <string name="hint_vaccine_name">Vaccine Name (e.g. Rabies)</string>
+    <string name="hint_date_given">Date Given (DD/MM/YYYY)</string>
+    <string name="hint_next_due">Next Due Date (DD/MM/YYYY)</string>
+    <string name="hint_clinic">Clinic / Vet Name</string>
+    <string name="hint_chat">Ask about your pet\'s health...</string>
+
+    <!-- AI system context -->
+    <string name="ai_system_prompt">You are PawCare AI, a friendly and knowledgeable pet health assistant. Answer questions about pet health, behaviour, nutrition, and care in simple, clear language. Always recommend consulting a qualified veterinarian for serious medical concerns, emergencies, or before changing any treatment. Keep responses concise and practical.</string>
+
+    <!-- Notification -->
+    <string name="notif_channel_id">pawcare_reminders</string>
+    <string name="notif_channel_name">Vaccination Reminders</string>
+    <string name="notif_title">Vaccination Due Soon!</string>
+    <string name="vaccine_count_format">%1$d %2$s</string>
+</resources>
